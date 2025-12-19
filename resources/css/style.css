@@ -1,0 +1,72 @@
+body {
+    background-color: black;
+    color: white;
+}
+
+#logo{
+    width: 50px;
+}
+
+
+.header{
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(https://picsum.photos/2000);
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.big-nav{
+    height: 150px;
+}
+
+.short-nav{
+    height: 75px;
+}
+
+.navbar{
+    transition: 0.5s;
+}
+
+.number{
+    font-size: 50px;
+    font-weight: 900;
+    color: white;
+}
+
+.btn_custom {
+    padding: 20px 30px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 50px;
+    
+}
+
+.card{
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    transition: 0.5s;
+    height: 180px;
+}
+
+.card:hover{
+    transform: scale(1.1);
+}
+
+.custom_btn{
+    
+    padding: 15px 0px;
+    background-color: darkblue;
+    color: white;
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 5px;
+
+}
+
+#user{
+    height: 150px;
+}
